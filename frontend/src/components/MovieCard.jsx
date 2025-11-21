@@ -1,6 +1,6 @@
+import "../css/MovieCard.css"
 
-
-function MovieCard({movie}){
+ function MovieCard({movie}){
 
 
     function onFavoriteClick(){
@@ -8,7 +8,7 @@ function MovieCard({movie}){
         alert("clicked")
     }
 
-   return
+   return(
    <div className="movie-card">
  
       <div className="movie-poster">
@@ -29,7 +29,7 @@ function MovieCard({movie}){
    </div>
 
 
-
+   )
 
 
 }
